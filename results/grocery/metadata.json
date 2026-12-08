@@ -1,0 +1,12 @@
+{
+  "source": "saved Databricks notebook output",
+  "basket_definition": "member and calendar date; distinct item descriptions",
+  "baskets": 391447,
+  "min_support": 0.01,
+  "min_confidence": 0.1,
+  "reported_frequent_singletons": 62,
+  "exported_singletons": 30,
+  "exported_frequent_pairs": 9,
+  "exported_rules": 13,
+  "original_raw_data_available": false
+}

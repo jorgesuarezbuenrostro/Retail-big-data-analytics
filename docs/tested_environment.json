@@ -1,0 +1,7 @@
+{
+  "python": "3.12.16",
+  "spark": "4.0.0",
+  "java": "OpenJDK 21",
+  "spark_execution": "local[2]",
+  "hadoop_validation": "actual Streaming scripts run through local sort; no Hadoop cluster rerun"
+}

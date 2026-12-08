@@ -1,0 +1,11 @@
+{
+  "spark_version": "4.0.0",
+  "invoice_lines": 541909,
+  "distinct_invoices": 25900,
+  "baskets": 25900,
+  "frequent_itemsets": 220,
+  "association_rules": 63,
+  "min_support": 0.02,
+  "min_confidence": 0.3,
+  "basket_definition": "all invoice IDs, including cancellations"
+}

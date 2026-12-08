@@ -1,0 +1,82 @@
+{
+  "assembled_file": "online_retail.csv.gz",
+  "assembled_bytes": 7494385,
+  "assembled_sha256": "5a4485723635fb41e7ef743e3c82f9dd5450c357f3a880605a925899c1aa27e6",
+  "parts": [
+    {
+      "file": "retail_parts/part-001.bin",
+      "bytes": 524286,
+      "sha256": "55182b24e2676aa533609315cc4fed320d785d09c35699e008008f09fc10f951"
+    },
+    {
+      "file": "retail_parts/part-002.bin",
+      "bytes": 524286,
+      "sha256": "446ebcb19e11eb9a43da7796f2f5c6b8751174c3b1376c41f3314bc29fd6631b"
+    },
+    {
+      "file": "retail_parts/part-003.bin",
+      "bytes": 524286,
+      "sha256": "166b3db9064d4f0af1e2f446bd6777bfc824741a1f9b5a2ae2b1739a4de7bc26"
+    },
+    {
+      "file": "retail_parts/part-004.bin",
+      "bytes": 524286,
+      "sha256": "f15e9aa7d522a130226f8130b79b15bc3e6dda01b76ea5eebcf2899fa1e80dfd"
+    },
+    {
+      "file": "retail_parts/part-005.bin",
+      "bytes": 524286,
+      "sha256": "51dfd89b764eea6cb93e9b52ca42f7b39c00b7f308a8a72760aa80537c516f6f"
+    },
+    {
+      "file": "retail_parts/part-006.bin",
+      "bytes": 524286,
+      "sha256": "119c63eeb3c1fc04a3aeb2d60d8671d2d7c7029e93cfbf1af6b7573bc3efcbcc"
+    },
+    {
+      "file": "retail_parts/part-007.bin",
+      "bytes": 524286,
+      "sha256": "745019f78978aa877c2e4358a61fc3c607d444651318fea92fb0ba82abbc539e"
+    },
+    {
+      "file": "retail_parts/part-008.bin",
+      "bytes": 524286,
+      "sha256": "0876449c44346e712a3bd9d95359b900e5aaeacfff6a48b59bd7eb7223b25718"
+    },
+    {
+      "file": "retail_parts/part-009.bin",
+      "bytes": 524286,
+      "sha256": "d437c3652295d1434b3e0f737d2b214709bb07c097df6cbe50e4eb3e5cce8d91"
+    },
+    {
+      "file": "retail_parts/part-010.bin",
+      "bytes": 524286,
+      "sha256": "7bd83b9077f6a6b2e4aa104e3e21d71440251e0c01e118b5c73c739cf4e02332"
+    },
+    {
+      "file": "retail_parts/part-011.bin",
+      "bytes": 524286,
+      "sha256": "1332be3d4745cb83a81726deb87ec8ec8dc205ce423b63666652bfcf20aa3439"
+    },
+    {
+      "file": "retail_parts/part-012.bin",
+      "bytes": 524286,
+      "sha256": "23c9aafca5c352b348c39003d96dd0fd0db783d050ab046acb3d93558896e4bc"
+    },
+    {
+      "file": "retail_parts/part-013.bin",
+      "bytes": 524286,
+      "sha256": "55f7d2f46957752dcfa3b65510288b154fe2a4b74457b6f40e6becc6d6b77ac3"
+    },
+    {
+      "file": "retail_parts/part-014.bin",
+      "bytes": 524286,
+      "sha256": "e7312eb628b20694d21b8350ae8926a2bbab4e32fa102cd4e0178d5caf653745"
+    },
+    {
+      "file": "retail_parts/part-015.bin",
+      "bytes": 154381,
+      "sha256": "888af93b556923ebaabeec6e3259b81ef9335a6c6d4f04c0f2daf352ea781475"
+    }
+  ]
+}

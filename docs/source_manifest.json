@@ -1,0 +1,50 @@
+{
+  "online_retail.csv": {
+    "bytes": 46089581,
+    "sha256": "fa77cc0f28a024843eed1ea0308b36315a244b16e2972efde1cfc4f4f0bcabad"
+  },
+  "spark_code.ipynb": {
+    "bytes": 13879,
+    "sha256": "6548ca63f2e6952945b34700daf5785a5e802c719afb9d8c381169a96afbc32d"
+  },
+  "module_3_affinity_analysis(1).ipynb": {
+    "bytes": 196296,
+    "sha256": "5e4b895d704a1bfe241be365c0e65c061f4d13e2cb740abf2fb8c4ee009751ef"
+  },
+  "Module3_activity.docx": {
+    "bytes": 27508,
+    "sha256": "3804e1a4a116cd586a6a1497ddc74edd5b11c0793d60b7915ee161339bb90e53"
+  },
+  "mapper_task1.py": {
+    "bytes": 546,
+    "sha256": "0a985c9cd02b2ecd430d8efc319c8ed95cadc1af8855ba8f50e4fe2763a775de"
+  },
+  "reducer_task1.py": {
+    "bytes": 591,
+    "sha256": "2d186fb6472052a68f1719e73826e97c8103148f3ffa3914e24b94954b404c67"
+  },
+  "mapper_task2 - Copy.py": {
+    "bytes": 485,
+    "sha256": "cd6034ebce27a2b7d8bcfb6bcb64ed13026a5db4dc0339fac9d669e1dbbcc193"
+  },
+  "reducer_task2 - Copy.py": {
+    "bytes": 664,
+    "sha256": "bf8798e13b755ddaddcb9333877b65f7f63120ebd62e6a0bc05c35a5296a1632"
+  },
+  "mapper_task3 - Copy.py": {
+    "bytes": 614,
+    "sha256": "9c3aa2f35fb6cd2586bc75764577207585405fd24e3011937419c5b6d226239d"
+  },
+  "reducer_task3 - Copy.py": {
+    "bytes": 648,
+    "sha256": "ca88481e779ac9c0225ec1233afe585b003d46a82e8eb2132225b24a6f095bc6"
+  },
+  "mapper_task4 - Copy.py": {
+    "bytes": 425,
+    "sha256": "bd5fba3819c65509f7db40b6d3555a394a6568a4e23cb6d15e9e9fdd5b481a3b"
+  },
+  "reducer_task4 - Copy.py": {
+    "bytes": 494,
+    "sha256": "7478bcb59bd9874beb9db2d1db444dc4bd21509a18c3497715ad564f31cf4771"
+  }
+}

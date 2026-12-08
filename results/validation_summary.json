@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "retail_invoice_lines": 541909,
+  "retail_invoice_ids": 25900,
+  "retail_countries": 38,
+  "retail_rules_checked": 10,
+  "uk_share_of_net_recorded_value": 0.8399690286862109,
+  "net_recorded_value_gbp": 9747747.934,
+  "positive_line_sales_value_gbp": 10666684.544,
+  "grocery_exported_pairs_checked": 9,
+  "grocery_exported_rules_checked": 13,
+  "grocery_positive_lift_directional_rules": 8,
+  "grocery_raw_data_reexecuted": false,
+  "hadoop_cluster_reexecuted": false,
+  "validation": [
+    "retail source checksum",
+    "Spark country totals against pandas",
+    "Streaming positive revenue against pandas",
+    "retail displayed rule counts against CSV baskets",
+    "grocery aggregate arithmetic"
+  ]
+}

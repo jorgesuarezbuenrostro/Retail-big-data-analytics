@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+spark-warehouse/
+artifacts/
+*.log
+data/online_retail.csv.gz
+data/retail_assembly_*.tmp

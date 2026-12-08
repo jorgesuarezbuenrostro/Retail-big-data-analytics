@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "execution": "local Python Streaming scripts with system sort",
+  "hadoop_cluster_reexecuted": false,
+  "input_lines": 541909,
+  "countries": 38,
+  "checked": [
+    "headerless input splits",
+    "line counts",
+    "positive quantities",
+    "positive-line revenue",
+    "global top 10"
+  ]
+}
